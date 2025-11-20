@@ -1,0 +1,79 @@
+/* SHOP SECTION */
+.shop {
+    text-align: center;
+    padding: 96px 8%;
+    background-color: #FFFFFF;
+}
+
+.shop h2 {
+    font-family: 'Outfit', sans-serif;
+    font-size: 32px;
+    color: #2A3B47;
+    margin-bottom: 8px;
+}
+
+.shop-subtitle {
+    color: #555;
+    font-size: 16px;
+    margin-bottom: 48px;
+}
+
+.shop-grid {
+    display: grid;
+    grid-template-columns: repeat(auto-fill, minmax(450px, 1fr));
+    gap: 32px;
+}
+
+.shop-grid a {
+    text-decoration: none;
+    color: #2A3B47;
+    display: block;
+}
+
+.product-card {
+    background-color: #fafafa;
+    border-radius: 15px;
+    padding: 24px;
+    box-shadow: 0 5px 15px rgba(0, 0, 0, 0.05);
+    transition: transform 0.3s ease, box-shadow 0.3s ease;
+}
+
+.product-card:hover {
+    transform: translateY(-5px);
+    box-shadow: 0 6px 20px rgba(0, 0, 0, 0.08);
+}
+
+.product-card img {
+    width: 100%;
+    border-radius: 12px;
+    margin-bottom: 16px;
+}
+
+.product-card h3 {
+    font-family: 'Outfit', sans-serif;
+    font-size: 18px;
+    margin-bottom: 12px;
+    line-height: 1.5;
+}
+
+.price {
+    display: block;
+    font-weight: 600;
+    color: #2A3B47;
+    margin-bottom: 16px;
+}
+
+.product-card button {
+    background-color: #7fb0d3;
+    color: #FFFFFF;
+    border: none;
+    border-radius: 30px;
+    padding: 12px 24px;
+    font-size: 14px;
+    cursor: pointer;
+    transition: background 0.3s ease;
+}
+
+.product-card button:hover {
+    background-color: #8cc4ec;
+}

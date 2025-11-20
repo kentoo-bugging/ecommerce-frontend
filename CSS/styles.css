@@ -1,0 +1,189 @@
+/* Google Font  */
+@import url('https://fonts.googleapis.com/css2?family=Lobster+Two:ital,wght@0,700;1,700&display=swap');
+@import url('https://fonts.googleapis.com/css2?family=Outfit:wght@100..900&display=swap');
+
+body {
+    margin: 0;
+    font-family: 'Outfit', sans-serif;
+    background-color: #FFFFFF;
+}
+
+/* HEADER */
+header {
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    padding: 20px 50px;
+    background-color: #FFFFFF;
+    position: sticky;
+    box-shadow: 0 2px 6px  #E8E8E8;
+    top: 0;
+    z-index: 1000;
+}
+
+.logo {
+    font-family: 'Lobster Two', sans-serif;
+    font-size: 20px;
+    font-weight: 700;
+    letter-spacing: 1px;
+    color: #2A3B47;
+}
+
+nav ul {
+    list-style: none;
+    display: flex;
+    gap: 32px;
+    margin: 0;
+    padding: 0;
+}
+
+nav a {
+    text-decoration: none;
+    color: #2A3B47;
+    font-weight: 500;
+    font-size: 15px;
+    transition: color 0.2s ease;
+}
+
+nav a:hover {
+    color: #6790ad;
+}
+
+.nav-btn {
+    background-color: #7fb0d3;
+    color: #FFFFFF;
+    padding: 12px 24px;
+    border-radius: 25px;
+    text-decoration: none;
+    font-weight: 500;
+    font-size: 15px;
+    transition: background 0.3s ease;
+}
+
+.nav-btn:hover {
+    background-color: #8cc4ec;
+}
+
+
+
+/* NEWSLETTER SECTION */
+.newsletter {
+    background-color: #FFFFFF;
+    text-align: center;
+    padding: 96px 8%;
+}
+
+.newsletter-content {
+    max-width: 600px;
+    margin: 0 auto;
+}
+
+.newsletter h2 {
+    font-family: 'Outfit', sans-serif;
+    font-size: 32px;
+    color: #2A3B47;
+    margin-bottom: 16px;
+}
+
+.newsletter p {
+    color: #555;
+    font-size: 16px;
+    line-height: 1.6;
+    margin-bottom: 32px;
+}
+
+.newsletter-form {
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    gap: 8px;
+    flex-wrap: wrap;
+}
+
+.newsletter-form input {
+    padding: 14px 20px;
+    border: 1px solid #ddd;
+    border-radius: 30px;
+    font-size: 14px;
+    width: 70%;
+    max-width: 350px;
+    outline: none;
+    transition: border 0.3s ease;
+}
+
+.newsletter-form input:focus {
+    border-color: #8cc4ec; 
+}
+
+.newsletter-form button {
+    background-color: #7fb0d3;
+    color: #FFFFFF;
+    border: none;
+    border-radius: 30px;
+    padding: 14px 28px;
+    font-size: 14px;
+    cursor: pointer;
+    transition: background 0.3s ease;
+}
+
+.newsletter-form button:hover {
+    background-color: #8cc4ec;
+}
+
+/* FOOTER SECTION */
+.footer {
+    background-color: #fafafa;
+    text-align: center;
+    padding: 64px 8% 32px;
+    color: #2A3B47;
+}
+
+.footer-logo {
+   font-family: 'Lobster Two', sans-serif;
+    font-size: 20px;
+    font-weight: 700;
+    letter-spacing: 1px;
+    color: #2A3B47;
+}
+
+.footer-links {
+    list-style: none;
+    display: flex;
+    justify-content: center;
+    gap: 32px;
+    margin: 16px 0 32px;
+    padding: 0;
+}
+
+.footer-links a {
+    text-decoration: none;
+    color: #555;
+    font-size: 14px;
+    transition: color 0.3s ease;
+}
+
+.footer-links a:hover {
+    color: #2A3B47;
+}
+
+.footer-socials {
+    margin-bottom: 24px;
+}
+
+.footer-socials a {
+    color: #2A3B47;
+    margin: 0 10px;
+    font-size: 20px;
+    transition: color 0.3s ease, transform 0.3s ease;
+}
+
+.footer-socials a:hover {
+    color: #8cc4ec;
+    transform: translateY(-3px);
+}
+
+footer-copy {
+    color: #777;
+    font-size: 13px;
+    margin-top: 16px; 
+}
